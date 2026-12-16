@@ -107,8 +107,8 @@ c*****or else you are out of luck!
 c*****format statements
 1001  format (60(' '))
 1003  format (22x,'MOOG IS CONTROLLED BY DRIVER ',a7)
-1017  format ('x11 -bg black -title MOOGplot -geom 1000x850+1280+300')
-1018  format ('x11 -bg black -title MOOGplot -geom 1000x850+1280+300')
+1017  format ('x11 -bg black -title MOOGplot -geom 900x1000+900+0')
+1018  format ('x11 -bg black -title MOOGplot -geom 900x1000+900+0')
 
 
       end

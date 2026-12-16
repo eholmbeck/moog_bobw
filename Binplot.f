@@ -112,18 +112,18 @@ c*****plot the synthetic spectra
          call sm_connect (xsyn,chunk(1,j),kount) 
          if (iflip .eq. 1) then
             call sm_relocate (xhi+0.045*(xlo-xhi),
-     .                     ylo+(0.12+0.06*j)*(yhi-ylo))
+     .                     ylo+(0.12+0.06*(nsyn+1-j))*(yhi-ylo))
             call sm_draw (xhi+0.005*(xlo-xhi),
-     .                 ylo+(0.12+0.06*j)*(yhi-ylo))
+     .                 ylo+(0.12+0.06*(nsyn+1-j))*(yhi-ylo))
             call sm_relocate (xhi+0.05*(xlo-xhi),
-     .                     ylo+(0.12+0.06*j)*(yhi-ylo))
+     .                     ylo+(0.12+0.06*(nsyn+1-j))*(yhi-ylo))
          else
             call sm_relocate (xlo+0.045*(xhi-xlo),
-     .                     ylo+(0.12+0.06*j)*(yhi-ylo))
+     .                     ylo+(0.12+0.06*(nsyn+1-j))*(yhi-ylo))
             call sm_draw (xlo+0.005*(xlo-xhi),
-     .                 ylo+(0.12+0.06*j)*(yhi-ylo))
+     .                 ylo+(0.12+0.06*(nsyn+1-j))*(yhi-ylo))
             call sm_relocate (xlo+0.05*(xhi-xlo),
-     .                     ylo+(0.12+0.06*j)*(yhi-ylo))
+     .                     ylo+(0.12+0.06*(nsyn+1-j))*(yhi-ylo))
          endif
          noff = 80*(j-1)
          call sm_lweight (2.2)
@@ -283,11 +283,11 @@ c  plot the array of deviations
          call sm_connect (xobs(lim1obs),dev(lim1obs),mount)
          write (array,3005) devsigma
          call sm_relocate(xhi-0.2*(xhi-xlo),
-     .                 ydown+(0.10+0.06*j)*(yup-ydown))
+     .                 ydown+(0.10+0.06*(nsyn+1-j))*(yup-ydown))
          call sm_relocate(xhi-0.24*(xhi-xlo),
-     .                 ydown+(0.10+0.06*j)*(yup-ydown))
+     .                 ydown+(0.10+0.06*(nsyn+1-j))*(yup-ydown))
          call sm_draw(xhi-0.215*(xhi-xlo),
-     .                 ydown+(0.10+0.06*j)*(yup-ydown))
+     .                 ydown+(0.10+0.06*(nsyn+1-j))*(yup-ydown))
          call sm_label (array)
          if (choice .eq. 'g') then
             noff = 80*(j-1)

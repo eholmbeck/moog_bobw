@@ -1,6 +1,6 @@
 # MOOG Best of Both Worlds
 
-This version combines the updates from Alex Ji's [MOOG with scatterin](https://github.com/alexji/moog17scat), but with the Supermongo (SM) capabilities back in.
+This version combines the updates from Alex Ji's [MOOG with scatterinig](https://github.com/alexji/moog17scat), but with the Supermongo (SM) capabilities back in.
 Shamelessly combined using Claude.
 
 This version has been tested on Apple M1 Max with arm64.
